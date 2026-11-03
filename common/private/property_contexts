@@ -29,10 +29,8 @@ ro.lineage.display.version             u:object_r:custom_version_prop:s0
 ro.lineage.build.version               u:object_r:custom_version_prop:s0
 ro.lineage.releasetype                 u:object_r:custom_version_prop:s0
 ro.lineage.device                      u:object_r:custom_version_prop:s0
-ro.evolution.version                   u:object_r:custom_version_prop:s0
-ro.evolution.display.version           u:object_r:custom_version_prop:s0
-ro.evolution.build.version             u:object_r:custom_version_prop:s0
-ro.evolution.build.type                u:object_r:custom_version_prop:s0
+# Evolution X and mod version stay hidden from third-party apps to limit fingerprinting
+ro.evolution.                          u:object_r:custom_version_prop:s0
 ro.modversion                          u:object_r:custom_version_prop:s0
 
 # Read from every app process by ApplicationPackageManager

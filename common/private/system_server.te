@@ -60,3 +60,6 @@ set_prop(system_server, bootloader_prop)
 
 # Stage the Play Integrity props that bionic serves to DroidGuard
 set_prop(system_server, pif_prop)
+
+# Allow framework code to read the ROM version
+get_prop(system_server, custom_version_prop)
